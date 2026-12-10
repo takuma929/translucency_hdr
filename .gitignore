@@ -1,0 +1,28 @@
+# OS and editor files
+.DS_Store
+._*
+*.asv
+*.m~
+~$*
+
+# Generated figures (run_all.m rebuilds them)
+figs/
+
+# Local material that is not part of the published code: manuscript drafts
+# and superseded scripts.
+doc/
+legacy/
+.claude/
+*.pdf
+*.docx
+
+# Large primary data, not distributed because of its size (see README)
+data/stimuli/
+data/raw_photos/
+data/mlds_pilot/
+
+# Experiment presentation code, calibration and stimulus preparation: not
+# needed to reproduce the figures and the numbers of the paper
+experiment/
+*.CR2
+*.cr2
